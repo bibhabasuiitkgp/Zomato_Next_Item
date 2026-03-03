@@ -1,4 +1,18 @@
+# ── Core Data & ML ──
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+
+# ── Deep Learning ──
+torch>=2.0.0
+gensim>=4.3.0
+
+# ── LLM Data Pipeline ──
 google-generativeai>=0.8.0
 requests>=2.31.0
 tqdm>=4.66.0
 tenacity>=8.2.0
+
+# ── Web App ──
+streamlit>=1.30.0
