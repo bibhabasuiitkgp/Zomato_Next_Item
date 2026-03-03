@@ -1,0 +1,5 @@
+__pycache__
+logs
+/output
+config.py
+convert_to_csv.py
